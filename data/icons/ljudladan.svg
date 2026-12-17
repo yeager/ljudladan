@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Personal sound library</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#e89543"/><stop offset="1" stop-color="#b86025"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#b86025"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <path d="M27 65V52a37 37 0 0 1 74 0v13" fill="none" stroke="#fff1dc" stroke-width="9"/><rect x="22" y="58" width="19" height="33" rx="9" fill="#fff"/><rect x="87" y="58" width="19" height="33" rx="9" fill="#fff"/><path d="M53 62v31m12-39v39m12-25v25" stroke="#ffe0a6" stroke-width="5" stroke-linecap="round"/><circle cx="53" cy="74" r="5" fill="#fff"/><circle cx="65" cy="64" r="5" fill="#fff"/><circle cx="77" cy="84" r="5" fill="#fff"/>
+</svg>
